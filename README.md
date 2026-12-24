@@ -1,0 +1,43 @@
+<p>
+<a href="https://4ll4u93.github.io">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
+    <img src="assets/banner.webp" width="100%" alt="Nguyen Manh Doan, Offensive Security Consultant. A simulated attack path crosses a server city until it reaches the domain controller.">
+  </picture>
+</a>
+</p>
+
+I find the path an attacker would take through an enterprise, prove that it works, and help the people who own it shut it down. I have worked in offensive security since 2017 and am based in Hanoi, Vietnam.
+
+**[Website and blog](https://4ll4u93.github.io)** &nbsp;·&nbsp; **[Full profile](https://4ll4u93.github.io/about/)** &nbsp;·&nbsp; **[doannmbk@gmail.com](mailto:doannmbk@gmail.com)**
+
+### Published vulnerabilities
+
+| CVE | Product | Weakness | CVSS 3.1 |
+| :-- | :-- | :-- | :-- |
+| [CVE-2021-20030](https://nvd.nist.gov/vuln/detail/CVE-2021-20030) | SonicWall GMS | Path traversal, no login needed | 7.5 High |
+| [CVE-2021-42776](https://nvd.nist.gov/vuln/detail/CVE-2021-42776) | CloverDX Server | XML external entity injection | 7.7 High |
+
+More on [Exploit-DB](https://www.exploit-db.com/?author=10220).
+
+### Certifications
+
+<p>
+  <img src="assets/osce3.svg" height="92" alt="OSCE³" title="OSCE³">&nbsp;
+  <img src="assets/osep.svg" height="92" alt="OSEP" title="OSEP">&nbsp;
+  <img src="assets/oswe.svg" height="92" alt="OSWE" title="OSWE">&nbsp;
+  <img src="assets/osed.svg" height="92" alt="OSED" title="OSED">&nbsp;
+  <img src="assets/crest-crt.png" height="92" alt="CREST CRT" title="CREST CRT">&nbsp;
+  <img src="assets/cissp.png" height="92" alt="CISSP" title="CISSP">&nbsp;
+  <img src="assets/aws-security.png" height="92" alt="AWS Certified Security, Specialty" title="AWS Certified Security, Specialty">&nbsp;
+  <img src="assets/az-500.svg" height="92" alt="Azure Security Engineer Associate" title="Azure Security Engineer Associate">
+</p>
+
+Also OSCP, OSCE and CEH v9.
+
+### What I work on
+
+- **Offensive security:** red teaming, Active Directory, web and mobile testing, exploit development, reverse engineering
+- **Cloud:** AWS and Microsoft Azure assessments
+- **Attack surface:** continuous discovery and vulnerability management
+- **Detection:** Splunk, MITRE ATT&CK and SOC operations
