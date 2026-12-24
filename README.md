@@ -23,17 +23,17 @@ I find the path an attacker would take through an enterprise, prove that it work
 ### Certifications
 
 <p>
-  <img src="assets/osce3.svg" height="92" alt="OSCE³" title="OSCE³">&nbsp;
+  <img src="assets/osce3.webp" height="92" alt="OSCE³" title="OSCE³">&nbsp;
   <img src="assets/osep.svg" height="92" alt="OSEP" title="OSEP">&nbsp;
   <img src="assets/oswe.svg" height="92" alt="OSWE" title="OSWE">&nbsp;
   <img src="assets/osed.svg" height="92" alt="OSED" title="OSED">&nbsp;
+  <img src="assets/osce.webp" height="92" alt="OSCE" title="OSCE">&nbsp;
+  <img src="assets/oscp.svg" height="92" alt="OSCP+" title="OSCP+">&nbsp;
   <img src="assets/crest-crt.png" height="92" alt="CREST CRT" title="CREST CRT">&nbsp;
-  <img src="assets/cissp.png" height="92" alt="CISSP" title="CISSP">&nbsp;
-  <img src="assets/aws-security.png" height="92" alt="AWS Certified Security, Specialty" title="AWS Certified Security, Specialty">&nbsp;
-  <img src="assets/az-500.svg" height="92" alt="Azure Security Engineer Associate" title="Azure Security Engineer Associate">
+  <img src="assets/cissp.png" height="92" alt="CISSP" title="CISSP">
 </p>
 
-Also OSCP, OSCE and CEH v9.
+Also CEH v9. Previously AWS Certified Security, Specialty (2023 to 2026) and Azure Security Engineer Associate (2023 to 2024).
 
 ### What I work on
 
