@@ -17,8 +17,8 @@ I find the path an attacker would take through an enterprise, prove that it work
 | :-- | :-- | :-- | :-- |
 | [CVE-2021-20030](https://nvd.nist.gov/vuln/detail/CVE-2021-20030) | SonicWall GMS | Path traversal, no login needed | 7.5 High |
 | [CVE-2021-42776](https://nvd.nist.gov/vuln/detail/CVE-2021-42776) | CloverDX Server | XML external entity injection | 7.7 High |
-
-More on [Exploit-DB](https://www.exploit-db.com/?author=10220).
+| [CVE-2019-25362](https://nvd.nist.gov/vuln/detail/CVE-2019-25362) | Alloksoft WMV Convertor | Buffer overflow, [exploit](https://www.exploit-db.com/exploits/47568) | 9.8 Critical |
+| [CVE-2019-25286](https://nvd.nist.gov/vuln/detail/CVE-2019-25286) | GCafé 3.0 | Unquoted service path, [exploit](https://www.exploit-db.com/exploits/47604) | 7.8 High |
 
 ### Certifications
 
