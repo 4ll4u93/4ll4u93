@@ -1,8 +1,8 @@
 <p>
 <a href="https://4ll4u93.github.io">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
-    <img src="assets/banner.webp" width="100%" alt="Nguyen Manh Doan, Offensive Security Consultant. A simulated attack path crosses a server city until it reaches the domain controller.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-red-still.webp">
+    <img src="assets/banner-red.webp" width="100%" alt="Nguyen Manh Doan, Offensive Security Consultant. A simulated attack path crosses a server city until it reaches the domain controller.">
   </picture>
 </a>
 </p>
