@@ -7,9 +7,9 @@
 </a>
 </p>
 
-I find the path an attacker would take through an enterprise, prove that it works, and help the people who own it shut it down. I have worked in offensive security since 2017 and am based in Hanoi, Vietnam.
+I founded and lead **[4ll4u](https://4ll4u93.github.io)**, an offensive security team of about 25 specialists. We find the path an attacker would take through an enterprise, prove that it works, and help the people who own it shut it down. I have worked in offensive security since 2017 and am based in Hanoi, Vietnam.
 
-**[Website](https://4ll4u93.github.io)** &nbsp;·&nbsp; **[Services](https://4ll4u93.github.io/services/)** &nbsp;·&nbsp; **[Full profile](https://4ll4u93.github.io/about/)** &nbsp;·&nbsp; **[doannmbk@gmail.com](mailto:doannmbk@gmail.com)**
+**[4ll4u](https://4ll4u93.github.io)** &nbsp;·&nbsp; **[Services](https://4ll4u93.github.io/services/)** &nbsp;·&nbsp; **[Full profile](https://4ll4u93.github.io/about/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/nguyen-doan-975248105/)** &nbsp;·&nbsp; **[Telegram](https://t.me/AllForYou27)** &nbsp;·&nbsp; **[doannmbk@gmail.com](mailto:doannmbk@gmail.com)**
 
 ### Published vulnerabilities
 
@@ -38,6 +38,6 @@ Also CEH v9. Previously AWS Certified Security, Specialty (2023 to 2026) and Azu
 ### What I work on
 
 - **Offensive security:** red teaming, Active Directory, web and mobile testing, exploit development, reverse engineering
-- **Cloud:** AWS and Microsoft Azure assessments
+- **Cloud:** AWS, Microsoft Azure and Google Cloud assessments
 - **Attack surface:** continuous discovery and vulnerability management
 - **Detection:** Splunk, MITRE ATT&CK and SOC operations
